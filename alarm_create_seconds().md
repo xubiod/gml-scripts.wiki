@@ -32,4 +32,5 @@ This creates an alarm with the ID of 0 that will last for 5 seconds.
 These are how you can set up what this function without using the function.
 
 `var sec = 5; alarm_set(0, sec * room_speed);`
+
 `var sec = 5; alarm[0] = sec * room_speed;`
