@@ -24,9 +24,12 @@ The seconds are calculated with the current `room_speed`, so changing `room_spee
 alarm_create_seconds(0, 5);
 ```
 
-This creates an alarm 0 that will last for 5 seconds.
+This creates an alarm with the ID of 0 that will last for 5 seconds.
 
 ---
 ### GML Equivalent:
 
-`var sec = 5; alarm_set(0, sec * room_speed);` or `var sec = 5; alarm[0] = sec * room_speed;`
+These are how you can set up what this function without using the function.
+
+`var sec = 5; alarm_set(0, sec * room_speed);`
+`var sec = 5; alarm[0] = sec * room_speed;`
