@@ -31,4 +31,4 @@ This creates an alarm with the ID of 0 that will last for 1.25 minutes (75 secon
 
 These are how you can set up what this function does without using the function.
 
-`var sec = 5; alarm_set(0, sec * room_speed * 60);` **or** `var sec = 5; alarm[0] = sec * room_speed * 60;`
+`var min = 1.25; alarm_set(0, min * room_speed * 60);` **or** `var min = 1.25; alarm[0] = min * room_speed * 60;`
