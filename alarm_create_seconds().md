@@ -1,7 +1,7 @@
 ## Creates an alarm by seconds, based on current room speed.
 
 **Syntax**
-> alarm_create_seconds(*alarm id**, *time*)
+> alarm_create_seconds(*alarm id*, *time*)
 
 | Argument        | Description                                                      |
 |-----------------|------------------------------------------------------------------|
