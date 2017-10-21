@@ -1,5 +1,4 @@
-## alarm_create_seconds()
-### Creates an alarm by seconds, based on current room speed.
+## Creates an alarm by seconds, based on current room speed.
 
 **Syntax**
 > alarm_create_seconds( *time*)
@@ -8,7 +7,7 @@
 |-----------------|------------------------------------------------------------------|
 | *time*          | The amount of seconds to set the alarm to. (Based on room speed) |
 
-**Returns: ** Nothing
+**Returns:** Nothing
 
 ---
 ### Descriptions
