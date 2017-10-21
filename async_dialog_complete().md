@@ -6,11 +6,6 @@
 **Returns:** Boolean
 
 ---
-### Description
-
-blegh
-
----
 ### Example:
 
 ```gml
