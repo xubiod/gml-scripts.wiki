@@ -12,6 +12,8 @@
 
 ### Async
 
+[async_dialog_complete()](https://github.com/xubiod/gml-scripts/wiki/async_dialog_complete())  
+
 ---
 ### Drawing
 
