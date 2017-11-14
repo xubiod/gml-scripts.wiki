@@ -17,6 +17,8 @@
 ---
 ### Drawing
 
+[draw_text_outline()](https://github.com/xubiod/gml-scripts/wiki/draw_text_outline())
+
 ---
 ### Math
 
